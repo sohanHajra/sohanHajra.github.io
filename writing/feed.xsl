@@ -25,7 +25,7 @@ li p{margin:6px 0 0;color:#3a3833}
 <p class="k">RSS feed</p>
 <h1><xsl:value-of select="title"/></h1>
 <p><xsl:value-of select="description"/></p>
-<div class="box">This page is a feed, meant for a reader app. Paste this address into Feedly, NetNewsWire, Inoreader or any RSS reader to get each new proposal and sequel:<br/><br/><code>https://sohanhajra.github.io/writing/feed.xml</code></div>
+<div class="box">This page is a feed, meant for a reader app. Paste this address into Feedly, NetNewsWire, Inoreader or any RSS reader to get each new proposal and sequel:<br/><br/><code>https://sohanhajra.com/writing/feed.xml</code></div>
 <ol>
 <xsl:for-each select="item">
 <li><span class="m"><xsl:value-of select="category"/> · <xsl:value-of select="substring(pubDate,6,11)"/></span><br/>

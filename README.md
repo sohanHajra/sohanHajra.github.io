@@ -22,4 +22,4 @@ Project claims are grounded in Sohan's CV, public LinkedIn profile, and the publ
 
 ## Deployment
 
-GitHub Pages: https://sohanhajra.github.io/
+Live at https://sohanhajra.com/ (GitHub Pages)
