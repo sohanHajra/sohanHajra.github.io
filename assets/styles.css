@@ -397,3 +397,19 @@ td + td { font-family: var(--mono); font-size: 14.5px; }
 .chip.v-sup { color: #2f6b3a; border-color: #2f6b3a; background: rgba(47,107,58,.08); }
 .chip.v-inc { color: #8a5a00; border-color: #a8761c; background: rgba(168,118,28,.10); }
 .chip.v-not { color: var(--accent); border-color: var(--accent); background: var(--accent-wash); }
+
+/* Proposals Lab figure + agent eval strip (2026-12-13) */
+.lab-figure { margin: 22px 0 0; max-width: 36rem; }
+.lab-fig { display: block; width: 100%; height: auto; overflow: visible; }
+.lab-fig .lf-base { stroke: var(--line-strong); stroke-width: 1; }
+.lab-fig .lf-lines path { fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-opacity: .55; stroke-linejoin: round; stroke-linecap: round; }
+.lab-fig .lf-ticks text, .lab-fig .lf-end { font-family: var(--mono); font-size: 12px; fill: var(--muted); }
+.lab-fig .lf-end { fill: var(--accent); }
+.lab-figure figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+.lab-now { margin: 16px 0 0; max-width: var(--measure); font-size: 15.5px; color: var(--muted); }
+.eval-strip { list-style: none; padding: 0; margin: 16px 0 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-family: var(--mono); font-size: 13px; }
+.eval-strip li.pass, .eval-strip li.fail { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 26px; height: 26px; padding: 0 6px; border: 1px solid var(--line-strong); }
+.eval-strip li.pass { color: #2f6b3a; }
+.eval-strip li.pass em { font-style: normal; color: var(--muted); font-size: 12px; }
+.eval-strip li.fail { color: var(--accent); background: var(--accent-wash); }
+.eval-strip li.cap { margin-left: 8px; color: var(--muted); font-size: 12.5px; }

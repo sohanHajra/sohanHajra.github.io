@@ -64,7 +64,7 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="assets/fonts/sourceserif4-normal-300-600-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/styles.css?v=20261213">
   <script src="assets/nav.js" defer></script>
   <script src="assets/ambient.js" defer></script>
   <script src="assets/hero.js" defer></script>
@@ -93,6 +93,7 @@
             <p class="open-to">Open to early-career roles in quantitative research and research engineering. <a href="mailto:sohancollege27@gmail.com">Email me&nbsp;→</a></p>
           </div>
           <ul class="teasers" aria-label="Elsewhere on this site">
+            <li><a href="#writing"><span class="t-k">Proposals</span><span class="t-v">Preregistered market studies, nulls published</span><span class="arrow" aria-hidden="true">→</span></a></li>
             <li><a href="#research"><span class="t-k">Research</span><span class="t-v">Closing auctions, walk-forward tests, ETF arbitrage</span><span class="arrow" aria-hidden="true">→</span></a></li>
             <li><a href="#workbench"><span class="t-k">Workbench</span><span class="t-v">A Kelly bankroll simulator: how much to bet on an edge</span><span class="arrow" aria-hidden="true">→</span></a></li>
           </ul>
@@ -123,6 +124,25 @@
         <li><strong><span class="n">02</span>Benchmark before celebrating</strong><span>A result matters only against a credible baseline, realistic costs, and the risk it takes.</span></li>
         <li><strong><span class="n">03</span>Explain the miss</strong><span>When a result disappoints, attribution and failure analysis teach more than another parameter sweep.</span></li>
       </ol>
+
+      <div class="group">
+        <div class="group-head"><h2>Proposals Lab</h2><span class="status live">02 in progress</span></div>
+        <div class="entry">
+          <div class="entry-index">∞</div>
+          <div>
+            <h3 class="h-gap">A weekly research-proposal series</h3>
+            <div class="body"><p>Each question goes from a one-page proposal to running code, with the hypothesis committed before any test data and null results published. <a href="#writing">01</a> came back inconclusive. Its sequel, <a href="writing/01-signal-to-fill.html#s01b">01.b</a>, held on all twelve unseen test days: a taker acting on a book signal pays more the longer its order waits.</p></div>
+            <figure class="lab-figure"><svg class="lab-fig" viewBox="0 0 560 200" role="img" aria-labelledby="labfig-t"><title id="labfig-t">Extra cost to a taker acting on a book signal as its order waits from 1 to 500 ms, one line per unseen test day. All twelve rise, to between 0.48 and 0.68 bps at 500 ms.</title><line class="lf-base" x1="8" x2="552" y1="166.0" y2="166.0"/><g class="lf-lines"><path d="M8.0 166.0 L68.7 162.0 L148.9 154.1 L209.6 146.4 L289.8 131.3 L350.4 116.1 L411.1 96.0 L491.3 65.2 L552.0 46.1"/><path d="M8.0 166.0 L68.7 162.2 L148.9 154.9 L209.6 147.3 L289.8 132.8 L350.4 119.4 L411.1 103.7 L491.3 79.0 L552.0 62.8"/><path d="M8.0 166.0 L68.7 159.7 L148.9 148.0 L209.6 137.5 L289.8 119.2 L350.4 104.6 L411.1 88.2 L491.3 64.1 L552.0 50.8"/><path d="M8.0 166.0 L68.7 158.1 L148.9 145.5 L209.6 134.3 L289.8 115.5 L350.4 102.1 L411.1 86.3 L491.3 60.3 L552.0 44.9"/><path d="M8.0 166.0 L68.7 158.2 L148.9 146.3 L209.6 137.6 L289.8 123.7 L350.4 113.5 L411.1 100.8 L491.3 77.5 L552.0 61.3"/><path d="M8.0 166.0 L68.7 159.5 L148.9 150.6 L209.6 142.1 L289.8 128.7 L350.4 118.4 L411.1 107.5 L491.3 88.6 L552.0 73.9"/><path d="M8.0 166.0 L68.7 156.1 L148.9 143.3 L209.6 132.3 L289.8 113.0 L350.4 97.7 L411.1 79.5 L491.3 53.0 L552.0 37.5"/><path d="M8.0 166.0 L68.7 158.3 L148.9 148.8 L209.6 140.1 L289.8 126.1 L350.4 116.2 L411.1 104.4 L491.3 86.0 L552.0 72.2"/><path d="M8.0 166.0 L68.7 159.0 L148.9 148.8 L209.6 139.7 L289.8 124.4 L350.4 112.4 L411.1 100.8 L491.3 78.6 L552.0 66.3"/><path d="M8.0 166.0 L68.7 155.3 L148.9 142.0 L209.6 130.7 L289.8 112.4 L350.4 98.4 L411.1 83.7 L491.3 60.9 L552.0 47.6"/><path d="M8.0 166.0 L68.7 155.2 L148.9 143.5 L209.6 134.2 L289.8 119.9 L350.4 110.3 L411.1 98.2 L491.3 77.7 L552.0 62.9"/><path d="M8.0 166.0 L68.7 153.9 L148.9 139.2 L209.6 127.2 L289.8 110.0 L350.4 97.8 L411.1 87.0 L491.3 61.6 L552.0 44.6"/></g><g class="lf-ticks"><text x="8.0" y="188" text-anchor="start">1 ms</text><text x="209.6" y="188" text-anchor="middle">10 ms</text><text x="411.1" y="188" text-anchor="middle">100 ms</text><text x="552.0" y="188" text-anchor="end">500 ms</text></g><text class="lf-end" x="552" y="29.2" text-anchor="end">0.48 to 0.68 bps</text></svg><figcaption>Extra taker cost by delay, one line per unseen day. 01.b, Binance BTCUSDT perpetual.</figcaption></figure>
+            <p class="lab-now">Now: <a href="#writing">02 &middot; Cost of Latency Curve</a> is in progress, and 01.c, a forward test of 01.b on eight new days, is preregistered and runs to February 2027. Every number in a release is traced to its results file by claimcheck, the lab&rsquo;s own checker.</p>
+            <div class="entry-links"><a href="https://github.com/sohanHajra/Proposals" target="_blank" rel="noopener">Proposals on GitHub<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a><a href="https://github.com/sohanHajra/Proposals/tree/main/claimcheck" target="_blank" rel="noopener">claimcheck<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></div>
+          </div>
+          <ul class="stats" aria-label="Series rules">
+            <li><span class="v">Pre-reg</span><span class="k">before test data</span></li>
+            <li><span class="v">Null</span><span class="k">results published</span></li>
+            <li><span class="v">Traced</span><span class="k">every number</span></li>
+          </ul>
+        </div>
+      </div>
 
       <div class="group">
         <div class="group-head"><h2>Selected work</h2><span class="aside">The site is the map; GitHub is the evidence.</span></div>
@@ -176,23 +196,6 @@
             </ol>
           </li>
         </ol>
-      </div>
-
-      <div class="group">
-        <div class="group-head"><h2>Proposals Lab</h2><span class="status live">02 in progress</span></div>
-        <div class="entry">
-          <div class="entry-index">∞</div>
-          <div>
-            <h3 class="h-gap">A weekly research-proposal series</h3>
-            <div class="body"><p>Each question goes from a one-page proposal to running code. Hypotheses are written down before results, dead ends stay in the log, and null results get published. The first, <a href="#writing">01 · From Signal to Fill</a>, came out on November 22, 2026 with an inconclusive verdict, reported as is. Its first sequel, <a href="writing/01-signal-to-fill.html#s01b">01.b · Signal Cost Confirm</a>, came out on November 25, 2026 and is supported: the cost to a taker acting on a signal showed up on all twelve unseen test days. The second, <a href="#writing">02 &middot; Cost of Latency Curve</a>, started on November 28, 2026 and is in progress.</p><p>Every release goes through claimcheck, the lab&rsquo;s own checker. Each number in the public notes is traced to the results file it came from, and the check fails if any sentence disagrees with the data. It also confirms that every cited source says how deeply it was read and that the preregistration was committed before any test data was touched.</p></div>
-            <div class="entry-links"><a href="https://github.com/sohanHajra/Proposals" target="_blank" rel="noopener">Proposals on GitHub<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a><a href="https://github.com/sohanHajra/Proposals/tree/main/claimcheck" target="_blank" rel="noopener">claimcheck<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></div>
-          </div>
-          <ul class="stats" aria-label="Series rules">
-            <li><span class="v">Pre-reg</span><span class="k">before test data</span></li>
-            <li><span class="v">Null</span><span class="k">results published</span></li>
-            <li><span class="v">Traced</span><span class="k">every number</span></li>
-          </ul>
-        </div>
       </div>
 
       <div class="group">
@@ -361,8 +364,8 @@
               <h3>Handoff Drift Eval</h3>
               <p class="field">Agent evaluation · 2026</p>
               <p class="q">Does a coding agent actually finish a multi-file change, or only say that it did?</p>
-              <div class="body"><p>A small agent task with its grader. The agent migrates a fill-reconciliation pipeline from float dollars to integer cents across two files, then regenerates the books and a handoff manifest. The grader ignores the agent's report: it runs the agent's pipeline on a holdout batch in a separate process and checks the files left on disk.</p>
-              <p class="result">A reference solution passes and eight deliberately broken variants fail. The README lists what the grader does not catch.</p></div>
+              <div class="body"><p>The agent migrates a fill pipeline from float dollars to integer cents across two files. The grader ignores its report, reruns the pipeline on a holdout in a separate process and checks the files on disk.</p></div>
+              <ol class="eval-strip" aria-label="Grader results"><li class="pass"><span aria-hidden="true">&#10003;</span><em>reference</em></li><li class="fail"><span aria-hidden="true">&#10007;</span></li><li class="fail"><span aria-hidden="true">&#10007;</span></li><li class="fail"><span aria-hidden="true">&#10007;</span></li><li class="fail"><span aria-hidden="true">&#10007;</span></li><li class="fail"><span aria-hidden="true">&#10007;</span></li><li class="fail"><span aria-hidden="true">&#10007;</span></li><li class="fail"><span aria-hidden="true">&#10007;</span></li><li class="fail"><span aria-hidden="true">&#10007;</span></li><li class="cap">8 broken variants, 8 caught</li></ol>
               <div class="entry-links"><a href="https://github.com/sohanHajra/handoff-drift-eval" target="_blank" rel="noopener">Handoff Drift Eval on GitHub<span class="ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></div>
             </div>
             <ul class="stats" aria-label="Grader">
