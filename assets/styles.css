@@ -413,3 +413,6 @@ td + td { font-family: var(--mono); font-size: 14.5px; }
 .eval-strip li.pass em { font-style: normal; color: var(--muted); font-size: 12px; }
 .eval-strip li.fail { color: var(--accent); background: var(--accent-wash); }
 .eval-strip li.cap { margin-left: 8px; color: var(--muted); font-size: 12.5px; }
+.seq-more { margin: 8px 0 0 58px; font-size: 14px; }
+.seq-more a { color: var(--muted); }
+@media (max-width: 720px) { .seq-more { margin-left: 54px; } }
