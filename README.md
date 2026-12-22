@@ -1,4 +1,4 @@
-# Sohan Hajra — Portfolio Website
+# Sohan Hajra - Portfolio Website
 
 Static portfolio for quantitative research, research engineering, quantitative development, and systematic trading.
 
