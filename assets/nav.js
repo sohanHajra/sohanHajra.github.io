@@ -8,7 +8,7 @@
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   // Older anchors from the previous one-page site, and deep links into a section.
   const aliases = { work: 'research', approach: 'research', publication: 'research', experience: 'cv', 'additional-work': 'workbench', play: 'workbench', kelly: 'workbench' };
-  const titles = { about: 'Sohan Hajra', research: 'Research · Sohan Hajra', writing: 'Writing · Sohan Hajra', cv: 'CV · Sohan Hajra', workbench: 'Workbench · Sohan Hajra' };
+  const titles = { about: 'Sohan Hajra', research: 'Research · Sohan Hajra', writing: 'Proposals · Sohan Hajra', cv: 'CV · Sohan Hajra', workbench: 'Workbench · Sohan Hajra' };
   let current = null;
   let fade;
 

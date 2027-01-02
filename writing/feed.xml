@@ -2,7 +2,7 @@
 <?xml-stylesheet type="text/xsl" href="feed.xsl"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Sohan Hajra · Writing</title>
+    <title>Sohan Hajra · Proposals</title>
     <link>https://sohanhajra.com/#writing</link>
     <atom:link href="https://sohanhajra.com/writing/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Research proposals taken from a one-page question to running code: what I believed, what broke, and what I believe now.</description>
